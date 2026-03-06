@@ -1,0 +1,11 @@
+{
+  "student_id": "6604101372",
+  "name": "เมธาวี จันสม",
+  "github_repo": "https://github.com/Mayfer17/matawee-jansom-6604101372-06-04-2026",
+  "backend_base_url": "https://mayfer-backend.onrender.com",
+  "frontend_url": "https://xxx.netlify.app",
+  "api": {
+    "health": "https://mayfer-backend.onrender.com/api/health",
+    "tasks": "https://mayfer-backend.onrender.com/api/tasks"
+  }
+}

@@ -1,16 +1,13 @@
-import { defineBoot } from '#q-app/wrappers'
+import { boot } from 'quasar/wrappers'
 import axios from 'axios'
 
-// 🌍 baseURL มาจาก .env (dev) หรือ fallback เป็น /api (prod)
-const apiBase = import.meta.env.VITE_API_URL || '/api'
-
 const api = axios.create({
-  baseURL: apiBase
+  baseURL: 'https://mayfer-backend.onrender.com'
 })
 
-export default defineBoot(({ app }) => {
+export default boot(({ app }) => {
   app.config.globalProperties.$axios = axios
   app.config.globalProperties.$api = api
 })
 
-export { api }
+export { axios, api }
